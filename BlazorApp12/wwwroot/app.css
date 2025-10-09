@@ -58,11 +58,20 @@ h1:focus {
     text-align: start;
 }
 
-
+.logoPage{
+    display: flex;
+    align-content: center;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    color:#6c6c6c ;   
+}
 .logo {
     display: flex;
     align-content: center;
     min-height: 100vh;
+    justify-content: center; 
+    align-items: center;
 }
 
 .logoCentre{
@@ -172,8 +181,8 @@ h1:focus {
 }
 
 .menu-btn:hover {
-    background-color: #000;
-    color: #fff;
+    background-color: #f6f6f6;
+    color: black;
 }
 
 .start-btn {
@@ -193,4 +202,116 @@ h1:focus {
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
+}
+
+.info{
+    display: flex;
+    justify-content: center;
+    /*flex-direction: column;*/
+    min-height: 100vh;
+}
+.infoText{
+    padding-top: 240px;
+    padding-bottom: 120px;
+    text-align: center;
+    font-size: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a5a5a5;
+}
+
+/*.infoText span {
+    opacity: 0;  изначально невидимый 
+ color: gray;  серый цвет по умолчанию 
+ animation: fadeInColor 0.5s forwards;
+}*/
+
+/*@keyframes fadeInColor {
+    from {
+        opacity: 0;
+        color: gray;
+    }
+    to {
+        opacity: 1;
+        color: black;
+    }
+}*/
+.f{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.uslugiPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    max-height: 100%
+}
+
+/* Заголовок "Услуги" */
+.textUslugi p {
+    font-size: 18px;
+    color: #BDBDBD;
+    padding-top: 120px;
+    text-align: center;
+}
+
+/* Контейнер для карточек */
+.services {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-top: 100px;
+    gap: 110px;
+    text-align: left;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 120px;
+    min-width: 1330px;
+    min-height: 404px;
+}
+
+
+/* Одна карточка */
+.service {
+    max-width: 250px;
+}
+
+/* Квадрат с иконкой */
+.iconBox {
+    width: 36px;
+    height: 36px;
+    background-color: #000;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Заголовки карточек */
+.service h3 {
+    padding-top: 28px;
+    font-size: 38px;
+    font-weight: 600;
+    padding-bottom: 60px;
+}
+
+/* Описание под заголовком */
+.service p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: black;
+}
+
+.proefti{
+    
 }
